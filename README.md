@@ -1,70 +1,44 @@
-<h2 align="center">Hi, I'm Kike! 👨‍💻</h2>
-<h3 align="center">Welcome to my GitHub profile!</h3>
+# Álvaro Narváez
 
-<p align="center">💡 I'm a passionate software developer who loves building, learning, and innovating through technology.</p>
+**Software Developer** · Cartagena de Indias, Colombia
 
----
-
-### 💻 About Me
-
-- 👨‍🎓 Passionate programming student with a drive for continuous growth
-- 📚 Constantly exploring new technologies and tools
-- ⚒️ Applying technical knowledge to real-world projects
-- 🚀 Enthusiastic about innovation and impactful software development
+I build backend systems and web applications with a focus on clean architecture, testing, and real-world impact. Always learning, always shipping.
 
 ---
 
-### 🛠️ Technologies & Tools
+## About
 
-<p align="center">
-  <a href="https://expressjs.com/" target="_blank" rel="noreferrer noopener">
-    <img src="https://www.vectorlogo.zone/logos/expressjs/expressjs-icon.svg" alt="Express" width="50" height="50"/>
-  </a>
-  <a href="https://nestjs.com/" target="_blank" rel="noreferrer noopener">
-    <img src="https://cdn.worldvectorlogo.com/logos/nestjs.svg" alt="NestJS" width="50" height="50"/>
-  </a>
-  <a href="https://angular.dev/" target="_blank" rel="noreferrer noopener">
-    <img src="https://cdn.worldvectorlogo.com/logos/angular-icon-1.svg" alt="Angular" width="50" height="50"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer noopener">
-    <img src="https://www.vectorlogo.zone/logos/mysql/mysql-icon.svg" alt="MySQL" width="50" height="50"/>
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer noopener">
-    <img src="https://cdn.worldvectorlogo.com/logos/mongodb-icon-1.svg" alt="MongoDB" width="50" height="50"/>
-  </a>
-  <a href="https://ionicframework.com/" target="_blank" rel="noreferrer noopener">
-    <img src="https://cdn.worldvectorlogo.com/logos/ionic-1.svg" alt="Ionic" width="50" height="50"/>
-  </a>
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer noopener">
-    <img src="https://cdn.worldvectorlogo.com/logos/firebase-1.svg" alt="Firebase" width="50" height="50"/>
-  </a>
-  <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer noopener">
-    <img src="https://cdn.worldvectorlogo.com/logos/aws-2.svg" alt="AWS" width="50" height="50"/>
-  </a>
-  <a href="https://www.heroku.com/" target="_blank" rel="noreferrer noopener">
-    <img src="https://cdn.worldvectorlogo.com/logos/heroku-4.svg" alt="Heroku" width="50" height="50"/>
-  </a>
-  <a href="https://jestjs.io/" target="_blank" rel="noreferrer noopener">
-    <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="Jest" width="50" height="50"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer noopener">
-    <img src="https://cdn.worldvectorlogo.com/logos/git-icon.svg" alt="Git" width="50" height="50"/>
-  </a>
-  <a href="https://postman.com" target="_blank" rel="noreferrer noopener">
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="50" height="50"/>
-  </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer noopener">
-    <img src="https://cdn.worldvectorlogo.com/logos/docker-4.svg" alt="Docker" width="50" height="50"/>
-  </a>
-</p>
+- Software developer focused on backend and full-stack development
+- Interested in APIs, databases, and cloud infrastructure
+- Currently deepening my knowledge of TypeScript, NestJS, and AWS
 
 ---
 
-### 💬 Let's Connect!
+## Stack
 
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/devkike)
-- 📧 Email: [alvaronarvaez.dev@gmail.com](mailto:alvaronarvaez.dev@gmail.com)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 
 ---
 
-<p align="center">✨ Thanks for stopping by! Feel free to connect and say hi! 👋</p>
+## Featured Projects
+
+- **[movie-reservation-system-api](https://github.com/DevKike/movie-reservation-system-api)** — REST API for movie ticket reservations built with TypeScript.
+- **[maintenance_management_system](https://github.com/DevKike/maintenance_management_system)** — System for managing maintenance workflows and assets.
+
+---
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devkike)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:alvaronarvaez.dev@gmail.com)
