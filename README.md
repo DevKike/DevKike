@@ -15,7 +15,6 @@ Backend and cloud developer with **2+ years of professional experience** buildin
 - **2+ years** of experience across backend, full-stack, and cloud development.
 - **Cloud-native:** serverless, microservices, event-driven architecture, and IaC with Terraform.
 - **AI engineering:** RAG pipelines, document indexing, and agents with Vertex AI & Gemini.
-- **Currently:** Scrum Developer at GLocation, building GCP services and AI agents.
 
 ---
 
@@ -67,14 +66,6 @@ Backend and cloud developer with **2+ years of professional experience** buildin
 - **[movie-reservation-system-api](https://github.com/DevKike/movie-reservation-system-api)** — Movie reservation backend with NestJS, PostgreSQL, and Redis.
 - **[MyPetCare](https://github.com/DevKike/MyPetCare)** — Mobile pet-care app with Ionic, Angular, and Firebase.
 - **[ecommerce-kafka](https://github.com/DevKike/ecommerce-kafka)** — Event-driven e-commerce backend powered by Kafka.
-
----
-
-## Education & Certifications
-
-- **B.Sc. in Systems Engineering** — coursework completed, pending graduation.
-- **Information Systems Technologist**.
-- AWS Certified Cloud Practitioner — *in progress* · Google Cloud (GKE, Terraform) · NestJS Masterclass · APTIS B2.
 
 ---
 
