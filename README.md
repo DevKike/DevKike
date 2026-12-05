@@ -1,54 +1,21 @@
 # Álvaro Narváez
 
-**Systems Engineer · Backend & Cloud Developer**
-Cartagena de Indias, Colombia
+**Systems Engineer · Backend & Cloud Developer** · Cartagena de Indias, Colombia
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devkike)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DevKike)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:alvaronarvaez.dev@gmail.com)
 
-I design scalable cloud-native architectures, production-grade full-stack systems, and conversational AI agents. Experienced in API integration, backend engineering, and DevOps within Agile and AI-assisted workflows.
+Backend and cloud developer with **2+ years of professional experience** building production systems with TypeScript, Node.js, and NestJS. I focus on scalable cloud-native architectures on **AWS & GCP**, event-driven services, and **conversational AI agents**.
 
 ---
 
-## About
+## At a Glance
 
-- Systems Engineer (completed coursework, pending graduation) and Information Systems Technologist.
-- Focused on backend engineering, cloud infrastructure (AWS & GCP), and conversational AI.
-- Currently working as a Scrum Developer at GLocation.
-- AWS Certified Cloud Practitioner in progress.
-
----
-
-## Experience
-
-**Scrum Developer** · GLocation — Remote · *Nov 2025 – Present*
-- Build full-stack applications, backend services, and APIs on Google Cloud Platform.
-- Develop conversational AI agents for document retrieval using Vertex AI, Gemini, and RAG techniques.
-- Implement event-driven architectures across relational, NoSQL, and analytical databases.
-
-**Node.js Backend Developer** · JP Development (SplitMe) — Cartagena · *May 2025 – Oct 2025*
-- Built high-performance backend services for large-scale CSV ingestion and processing.
-- Refactored the codebase for readability, security, and maintainability.
-- Designed complex NoSQL queries and email-based invitation workflows.
-
-**Node.js Full Stack Developer** · Dran Digital (Gooway) — Cartagena · *Feb 2025 – May 2025*
-- Developed a tourism booking platform with authentication, roles, bookings, and PayU payments.
-- Implemented Google login, password recovery, transactional emails, and AWS S3 image handling.
-- Added Redis caching and queues to improve concurrency and performance.
-
-**Software Development Intern** · Fundación Universitaria Colombo Internacional — Cartagena · *Jul 2024 – Dec 2024*
-- Built a maintenance management system (TypeScript, Angular) for university campuses.
-- Centralized maintenance tracking with real-time status updates, forms, and role management.
-
----
-
-## Featured Projects
-
-- **[movie-reservation-system-api](https://github.com/DevKike/movie-reservation-system-api)** — Movie reservation backend built with NestJS, PostgreSQL, and Redis: RBAC, seat booking, overbooking prevention, and billing.
-- **[MyPetCare](https://github.com/DevKike/MyPetCare)** — Mobile pet-care app built with Ionic, Angular, and Firebase: pet profiles, vaccination records, photos, and real-time sync.
-- **[maintenance_management_system](https://github.com/DevKike/maintenance_management_system)** — Campus maintenance platform built with TypeScript and Angular.
-- **[ecommerce-kafka](https://github.com/DevKike/ecommerce-kafka)** — Event-driven e-commerce backend powered by Kafka and TypeScript.
+- **2+ years** of experience across backend, full-stack, and cloud development.
+- **Cloud-native:** serverless, microservices, event-driven architecture, and IaC with Terraform.
+- **AI engineering:** RAG pipelines, document indexing, and agents with Vertex AI & Gemini.
+- **Currently:** Scrum Developer at GLocation, building GCP services and AI agents.
 
 ---
 
@@ -58,6 +25,7 @@ I design scalable cloud-native architectures, production-grade full-stack system
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square)
 
 **Backend**  
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -70,7 +38,7 @@ I design scalable cloud-native architectures, production-grade full-stack system
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white)
 
-**Databases**  
+**Data**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
@@ -86,22 +54,28 @@ I design scalable cloud-native architectures, production-grade full-stack system
 
 ---
 
-## Education
+## Architecture & Practices
 
-- **B.Sc. in Systems Engineering** — Fundación Universitaria Colombo Internacional · 2022 – 2026 *(coursework completed, pending graduation)*
-- **Technologist in Information Systems and Software Development** — Fundación Universitaria Colombo Internacional · 2022 – 2024
-- **Intensive English Program** — Centro Colombo Americano de Cartagena · 2022 – 2024
+- **Patterns:** Clean Architecture, Hexagonal Architecture, DDD, SOLID, DRY, KISS, Design Patterns.
+- **Systems:** RESTful APIs, Event-Driven Architecture, Microservices, Serverless.
+- **Workflow:** Agile (Scrum), Spec-Driven Development, AI-assisted development with MCPs.
+- **Testing:** Jest and Playwright (unit, E2E, functional).
 
 ---
 
-## Certifications
+## Featured Projects
 
-- AWS Certified Cloud Practitioner — *in progress*
-- Architecting with Google Kubernetes Engine: Foundations — Google Skills
-- Build Infrastructure with Terraform on Google Cloud — Google Skills
-- NestJS Masterclass — Udemy
-- Design Patterns in TypeScript — Udemy
-- APTIS International Certification, Level B2 (CEFR) — British Council
+- **[movie-reservation-system-api](https://github.com/DevKike/movie-reservation-system-api)** — Movie reservation backend with NestJS, PostgreSQL, and Redis.
+- **[MyPetCare](https://github.com/DevKike/MyPetCare)** — Mobile pet-care app with Ionic, Angular, and Firebase.
+- **[ecommerce-kafka](https://github.com/DevKike/ecommerce-kafka)** — Event-driven e-commerce backend powered by Kafka.
+
+---
+
+## Education & Certifications
+
+- **B.Sc. in Systems Engineering** — coursework completed, pending graduation.
+- **Information Systems Technologist**.
+- AWS Certified Cloud Practitioner — *in progress* · Google Cloud (GKE, Terraform) · NestJS Masterclass · APTIS B2.
 
 ---
 
